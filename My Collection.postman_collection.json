@@ -1,0 +1,327 @@
+{
+  "info": {
+    "_postman_id": "0b1581a8-dac8-4a79-8c05-0ecd1edd6466",
+    "name": "My Collection",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52516374",
+    "_collection_link": "https://go.postman.co/collection/52516374-0b1581a8-dac8-4a79-8c05-0ecd1edd6466?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get data",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        },
+        "description": "This is a GET request and it is used to \"get\" data from an endpoint. There is no request body for a GET request, but you can use query parameters to help specify the resource you want data on (e.g., in this request, we have `id=1`).\n\nA successful GET response will have a `200 OK` status, and should include some kind of response body - for example, HTML web content or JSON data."
+      },
+      "response": []
+    },
+    {
+      "name": "Post data",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t\"name\": \"Add your name in the body\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": ""
+        },
+        "description": "This is a POST request, submitting data to an API via the request body. This request submits JSON data, and the data is reflected in the response.\n\nA successful POST request typically returns a `200 OK` or `201 Created` response code."
+      },
+      "response": []
+    },
+    {
+      "name": "Cuenta CLABE fake",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/Clabes/43815",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "Clabes",
+            "43815"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lista de Estados",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Estados",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Estados"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Municipios por Estado",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Hidalgo/Alcaldias",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Hidalgo",
+            "Alcaldias"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Estado y Alcaldia",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Estados/13/Alcaldias/69",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Estados",
+            "13",
+            "Alcaldias",
+            "69"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lista Codigos Postales",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/43815",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "43815"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Fraccionamiento",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Fraccionamiento/Buscar",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Fraccionamiento",
+            "Buscar"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "No sirve ",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Estados/13/Alcaldias/69/Fraccionamiento/Buscar",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Estados",
+            "13",
+            "Alcaldias",
+            "69",
+            "Fraccionamiento",
+            "Buscar"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CP_Alealtorio",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Aleatorio",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Aleatorio"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Estado_Alealtorio",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Estados/13/Aleatorio",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Estados",
+            "13",
+            "Aleatorio"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+    <html lang="es">
+    <head>
+    <meta charset="UTF-8">
+    <title>Tarea Dragon Ball</title>
+</head>
+<body>
+    <h3>Consultar personaje</h3>
+    <p>Escribe el id:</p>
+    <input type="text" id="caja">
+        <button onclick="consultar()">Consultar</button><br><br>
+
+    <div id="info">
+        <script>
+
+            function consultar(){
+            var numero = document.getElementById("caja").value;
+            var direccion = "https://dragonball-api.com/api/characters/" + numero;
+
+            fetch(direccion)
+                .then(function(respuesta){
+                    return respuesta.json();
+                })
+                .then(function(datos){
+
+            document.getElementById("info").innerHTML =
+                "<h2>"+datos.name+"</h2>" +
+                "<img src='"+datos.image+"' width='180'>" +
+                "<p>Raza: "+datos.race+"</p>";
+            });s
+            }
+
+        </script>
+    </div>   
+</body>
+</html>
